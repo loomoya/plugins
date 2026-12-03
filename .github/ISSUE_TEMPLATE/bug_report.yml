@@ -1,0 +1,71 @@
+name: IDE 问题
+description: 桌面壳、VS Code / JetBrains 扩展或 LSP 接入异常
+title: "[IDE] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先确认 `loomoya --version` 能正常执行，编辑器问题多数源于 CLI 不在 PATH。
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: 涉及端
+      options:
+        - 桌面壳
+        - VS Code 扩展
+        - JetBrains 扩展
+        - LSP 接入
+        - 不确定
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      placeholder: 期望 …，实际 …
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: 版本信息
+      description: `loomoya --version`、IDE 版本、扩展版本
+      placeholder: loomoya 0.3.4 / VS Code 1.95 / 扩展 0.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: 操作系统
+      placeholder: macOS 15.2 arm64
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志或报错
+      description: 编辑器输出面板、LSP 日志；注意去掉令牌与隐私信息
+      render: shell
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我已搜索过现有 Issue
+          required: true
