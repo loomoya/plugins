@@ -1,0 +1,32 @@
+name: 功能建议
+description: 提出桌面壳或编辑器侧的改进想法
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先说清楚要解决的问题，再说设想的方案。方案可以改，问题不能含糊。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你想解决什么问题
+      placeholder: 我在 … 场景下需要 …，目前只能手动 …
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你的设想
+      description: 期望的命令、参数或输出形态
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 考虑过的替代方案
+    validations:
+      required: false
