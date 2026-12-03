@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: CLI 问题
+    url: https://github.com/loomoya/cli/issues
+    about: 命令行行为、摄取与编译相关问题请到 cli 仓库
+  - name: 云端账号与额度
+    url: https://github.com/loomoya/cloud/issues
+    about: 登录、额度、支付与 API Key 请到 cloud 仓库
+  - name: 桌面端问题
+    url: https://github.com/loomoya/desk/issues
+    about: 安装、启动与窗口相关请到 desk 仓库
+  - name: 安全问题
+    url: https://github.com/loomoya/ide/blob/main/SECURITY.md
+    about: 漏洞请勿公开提交
