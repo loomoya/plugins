@@ -35,7 +35,6 @@ loomoya --version
 | | |
 | --- | --- |
 | CLI | https://github.com/loomoya/cli |
-| 桌面端 | https://github.com/loomoya/desk |
 | 云端 | https://cloud.loomoya.com |
 
 ## 反馈

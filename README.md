@@ -39,7 +39,6 @@ If `loomoya` is not on PATH, point the extension at it with `loomoya.binary` and
 | | |
 | --- | --- |
 | CLI | https://github.com/loomoya/cli |
-| Desktop | https://github.com/loomoya/desk |
 | Cloud | https://cloud.loomoya.com |
 
 ## Feedback
